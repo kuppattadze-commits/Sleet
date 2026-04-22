@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+    <link rel="stylesheet" href="./login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+</head>
+<body>
+
+
+      <header>
+        <div class="wht-bg">
+            <a href="./index.html">
+            <div class="ms">Mount Sleet</div>
+            <div class="wt">Winter Tours</div>
+            </a>
+        </div>
+         <div class="burger-menu">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+        <div class="hdr-2">
+            <div class="page-a"><a href="./about.html">About</a></div>
+            <div class="page-t"><a href="./trial.html">Trials</a></div>
+            <div class="page-c"><a href="./contact.html">Contact</a></div>
+            <div class="page-b"><a href="./blog.html">Blog</a></div>
+        </div>
+        <div class="hdr-3">
+            <i class="fa-solid fa-circle-user"></i>
+            <div class="lg"><a href="./index.html">Log In</a></div>
+        </div>
+    </header>
+
+
+    <img src="./contact-bg.avif" alt="" class="bg">
+
+    <div class="title">
+        <div class="title1">Log In</div>
+        <div class="title2">This is the space to share your business's contact information.
+             Let people know the best ways to get in touch and encourage them to reach out.</div>
+    </div>
+
+    <form class="contact-form">
+    <div class="form-row">
+        <div class="form-group">
+            <label for="firstName">First name <span class="required">*</span></label>
+            <input type="text" id="firstName" name="firstName" required>
+        </div>
+        <div class="form-group">
+            <label for="lastName">Last name <span class="required">*</span></label>
+            <input type="text" id="lastName" name="lastName" required>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label for="email">Email <span class="required">*</span></label>
+        <input type="email" id="email" name="email" required>
+    </div>
+
+    <div class="form-group">
+        <label for="phone">Phone</label>
+        <div class="phone-input-wrapper">
+            <select id="countryCode" name="countryCode" class="country-code">
+                <option value="+1">🇺🇸 +1</option>
+                <option value="+44">🇬🇧 +44</option>
+                <option value="+33">🇫🇷 +33</option>
+                <option value="+49">🇩🇪 +49</option>
+                <option value="+39">🇮🇹 +39</option>
+                <option value="+34">🇪🇸 +34</option>
+                <option value="+995">🇬🇪 +995</option>
+            </select>
+            <input type="tel" id="phone" name="phone" placeholder="000 000 000">
+        </div>
+    </div>
+
+
+    <button type="submit" class="submit-btn">Submit</button>
+</form>
+
+
+ 
+    <div class="naive">
+        <div class="div1">Address: 500 Terry Francine Street San Francisco, CA 94158</div>
+        <div class="div2">Mail: info@mysite.com</div>
+        <div class="div3">Tel: 123-456-7890</div>
+    </div>
+
+
+
+
+    <footer>
+        <div>
+            <div class="wht-bg">
+            <a href="./index.html">
+            <div class="ms">Mount Sleet</div>
+            <div class="wt">Winter Tours</div>
+            </a>
+            </div>
+        </div>
+        <div class="hed-in-fot">
+            <div><a class="page-a" href="./about.html">About</a></div>
+            <div><a class="page-t" href="./trial.html">Trials</a></div>
+            <div><a class="page-c" href="./contact.html">Contact</a></div>
+            <div><a class="page-b" href="./blog.html">Blog</a></div>
+        </div>
+        <div class="policies">
+            <a class="pol-1" href="">Privacy Policy</a>
+            <a class="pol-2" href="">Terms-Conditions</a>
+            <a class="pol-3" href="">Shipping Policy</a>
+            <a class="pol-4" href="">Refund Policy</a>
+            <a class="pol-5" href="">Accessibility Statement</a>
+        </div>
+        <div class="links">
+            <div class="links-flex">
+                <a class="face" href="">Facebook</a>
+                <a class="insta" href="">Instagram</a>
+            </div>
+            <div class="at">© 2035 by Adventure Tour Company. Powered and secured by <a class="wix" href="https://www.wix.com" target="_blank" >Wix</a></div>
+        </div>
+        <div>
+            <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d335313.64228728507!2d-3.5018481125202086!3d54.48347115286823!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487cc22f09d6b4d9%3A0x737bbd8deab7bc9e!2sSteel%20Fell!5e1!3m2!1ska!2sge!4v1776844593510!5m2!1ska!2sge" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+            </iframe>
+        </div>
+    </footer>
+
+
+    
+
+
+
+
+<script>
+let lastScroll = 0;
+const header = document.querySelector("header");
+const scrollThreshold = 100; // რამდენზე მერე დაიწყოს გაქრობა
+
+window.addEventListener("scroll", () => {
+  let currentScroll = window.pageYOffset;
+
+  // სანამ threshold-ს არ გადააჭარბებს — არ ქრება
+  if (currentScroll <= scrollThreshold) {
+    header.classList.remove("hide");
+    return;
+  }
+
+  if (currentScroll > lastScroll) {
+    header.classList.add("hide"); // ქვემოთ სკროლი
+  } else {
+    header.classList.remove("hide"); // ზემოთ სკროლი
+  }
+
+  lastScroll = currentScroll;
+});
+</script>
+
+<script>
+    const burgerMenu = document.querySelector('.burger-menu');
+    const hdrTwo = document.querySelector('.hdr-2');
+    
+    burgerMenu.addEventListener('click', () => {
+        burgerMenu.classList.toggle('active');
+        hdrTwo.classList.toggle('open');
+    });
+    
+    // მენიუ დახურვა, როდესაც ლინკზე დაწკაპო
+    document.querySelectorAll('.hdr-2 a').forEach(link => {
+        link.addEventListener('click', () => {
+            burgerMenu.classList.remove('active');
+            hdrTwo.classList.remove('open');
+        });
+    });
+</script>
+    
+</body>
+</html>
